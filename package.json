@@ -1,0 +1,11 @@
+{
+  "name": "product-promo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes [email] preview",
+    "check": "npx --yes [email] check",
+    "render": "npx --yes [email] render",
+    "share": "npx --yes [email] share"
+  }
+}
